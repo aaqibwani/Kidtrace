@@ -322,7 +322,7 @@ if (activePoints.isNotEmpty()) {
 drawNormalizedStroke(selectedColor, activePoints, strokeWidth)
 }
 }
-AnimatedVisibility(
+            androidx.compose.animation.AnimatedVisibility(
 visible = showCelebration,
 enter = fadeIn(),
 exit = fadeOut(),
